@@ -37,7 +37,7 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 ![image](https://github.com/lakshika180928/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/main/Screenshot%202026-11-30%20141618.png)
-
+![image](https://github.com/lakshika180928/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/main/AA.png)
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
 
